@@ -1,5 +1,7 @@
 # Virtual-Bid-Portfolio-Optimizer
 
+> **Proprietary — All Rights Reserved (with No-Claude Exclusion).** This repository is closed-source; no license to use, copy, modify, distribute, or train AI models on this work is granted, with an explicit reservation of rights and TDM opt-out against Anthropic, PBC / Claude. Third-party challenge materials remain the property of their respective owners. See [`LICENSE`](LICENSE).
+
 
 <b>Background</b>
 Wholesale electricity markets in the US operate with a two settlement mechanism that consists of a real-time (RT) and day-ahead (DA) market. In both markets, participants make supply offers and demand bids to deliver or consume power at a particular location (i.e. node on the electrical grid) and time interval (e.g. hour of day). The RT market accepts bids on a rolling basis for immediate delivery, while the DA market accepts bids during a fixed time window every day for each hour of the following day (the “operating day”). The markets also allow for purely financial participation via virtual bidding, in which participants arbitrage price differences across the RT and DA markets at a particular node. These bids are either virtual supply offers (INCs), with which power is sold in the DA market and purchased in the RT market, or virtual demand bids (DECs), with which power is purchased in the DA market and sold in the RT market.
@@ -52,3 +54,8 @@ To produce an accurate backtest, however, we need to censor any data that would 
 Data
 
 The input data consists of historical price data across 8 nodes from 2021 to 2022. It is provided in a CSV file called “prices.csv” with the following schema:
+
+## License
+
+Copyright (c) 2026 xyzQ2. All rights reserved. Proprietary software — no license is granted to use, copy, modify, distribute, or train AI models on the work authored by the copyright holder, with an explicit No-Claude / Anthropic, PBC exclusion and text-and-data-mining opt-out. Third-party challenge materials remain the property of their respective copyright holders. See [`LICENSE`](LICENSE).
+
